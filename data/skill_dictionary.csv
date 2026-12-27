@@ -1,0 +1,68 @@
+skill,category,aliases,learning_topic,est_weeks,difficulty,resource_hint
+Python,Programming,"python;py;python3",Python fundamentals for data and software engineering (data structures functions OOP and virtual environments),2,Beginner,Official Python Tutorial & Practice Problems
+SQL,Databases,"sql;structured query language;mysql;sqlite;t-sql",Relational database querying with JOINs CTEs aggregations window functions and indexing,2,Beginner,SQLBolt and Mode SQL Tutorial
+PostgreSQL,Databases,"postgresql;postgres;psql",PostgreSQL schema design query optimization constraints and indexing,1,Intermediate,PostgreSQL Official Documentation
+MongoDB,Databases,"mongodb;mongo;nosql",NoSQL document modeling aggregation pipelines and indexing in MongoDB,1,Intermediate,MongoDB University Free Courses
+Java,Programming,"java;core java",Java OOP collections multithreading and Maven/Gradle project setup,3,Intermediate,Oracle Java Tutorials
+C++,Programming,"c++;cpp",Modern C++ memory management STL containers and performance optimization,3,Intermediate,learncpp.com
+C#,Programming,"c#;csharp;c sharp",C# syntax LINQ async/await and object-oriented patterns,2,Intermediate,Microsoft Learn C# Path
+.NET,Frameworks & Backend,".net;dotnet;asp.net;asp.net core",Building web APIs and services with ASP.NET Core and Entity Framework,2,Intermediate,Microsoft Learn .NET Path
+JavaScript,Programming,"javascript;js;ecmascript",Modern ES6+ JavaScript DOM manipulation promises and async/await,2,Beginner,MDN Web Docs JavaScript Guide
+TypeScript,Programming,"typescript;ts",Type-safe application development with TypeScript interfaces and generics,1,Intermediate,TypeScript Handbook
+HTML/CSS,Web & Frontend,"html;css;html5;css3;html/css",Semantic HTML5 responsive layouts with Flexbox and CSS Grid,1,Beginner,MDN Web Docs HTML & CSS
+React,Web & Frontend,"react;reactjs;react.js",Component-based UI development with React hooks state and API fetching,2,Intermediate,React Official Documentation
+Node.js,Frameworks & Backend,"node.js;nodejs;node",Server-side JavaScript REST APIs and async event loops in Node.js,2,Intermediate,Node.js Official Learn Guides
+R,Programming,"r language;rstudio;r programming",Statistical computing and visualization using tidyverse and ggplot2 in R,2,Beginner,R for Data Science (Free Online Book)
+Excel,Data & Analytics,"excel;microsoft excel;ms excel;spreadsheets;pivot tables;vlookup",Excel formulas XLOOKUP PivotTables Power Query and dashboard formatting,1,Beginner,Microsoft Excel Training Center
+Pandas,Data & Analytics,"pandas;pd",Data manipulation cleaning merging groupby operations and time-series with Pandas,1,Beginner,Pandas 10 Minutes & User Guide
+NumPy,Data & Analytics,"numpy;np",Vectorized numerical computing arrays broadcasting and linear algebra in NumPy,1,Beginner,NumPy Quickstart Tutorial
+Power BI,Data & Analytics,"power bi;powerbi;dax",Interactive dashboards data modeling Power Query and DAX measures in Power BI,2,Beginner,Microsoft Learn Power BI Path
+Tableau,Data & Analytics,"tableau;tableau public;tableau desktop",Visual analytics calculated fields filters and storyboards in Tableau,2,Beginner,Tableau Public Free Training Videos
+Data Visualization,Data & Analytics,"data visualization;data viz;dashboarding;storytelling with data",Choosing effective chart types visual hierarchy and communicating insights clearly,1,Beginner,Fundamentals of Data Visualization Guide
+Matplotlib,Data & Analytics,"matplotlib;pyplot",Custom static charts subplots annotations and styling with Matplotlib,1,Beginner,Matplotlib Tutorials
+Plotly,Data & Analytics,"plotly;plotly express",Interactive web charts hover tooltips and dashboards using Plotly,1,Beginner,Plotly Python Graphing Library Docs
+Statistics,Data & Analytics,"statistics;statistical analysis;probability;hypothesis testing;regression analysis",Descriptive statistics probability distributions confidence intervals and hypothesis testing,2,Beginner,Khan Academy Statistics & StatQuest
+EDA,Data & Analytics,"eda;exploratory data analysis",Systematic exploratory data analysis outlier checks correlations and distribution profiling,1,Beginner,Kaggle Exploratory Data Analysis Course
+Data Cleaning,Data & Analytics,"data cleaning;data wrangling;data preprocessing;data munging",Handling missing values duplicates schema mismatches outliers and type conversion,1,Beginner,Kaggle Data Cleaning Micro-Course
+ETL,Data & Analytics,"etl;elt;data pipelines;data pipeline;extract transform load",Designing repeatable Extract-Transform-Load workflows and data validation checks,2,Intermediate,Data Engineering Zoomcamp / Airflow Basics
+A/B Testing,Data & Analytics,"a/b testing;ab testing;split testing;experimentation",Experiment design sample size estimation p-values and interpreting lift responsibly,1,Intermediate,Udacity / StatQuest A/B Testing Concepts
+Machine Learning,ML & AI,"machine learning;ml;supervised learning;unsupervised learning;predictive modeling",Core ML workflow train/validation splits bias-variance tradeoff and common algorithms,3,Intermediate,Scikit-learn User Guide & Andrew Ng ML Course
+scikit-learn,ML & AI,"scikit-learn;sklearn;scikit learn",Building pipelines preprocessing models cross-validation and hyperparameter tuning in scikit-learn,2,Intermediate,Scikit-learn Official Tutorials
+Feature Engineering,ML & AI,"feature engineering;feature selection;encoding;scaling",Encoding categorical features scaling numeric inputs interaction features and leakage prevention,1,Intermediate,Kaggle Feature Engineering Micro-Course
+Model Evaluation,ML & AI,"model evaluation;confusion matrix;roc auc;f1 score;cross validation;cross-validation",Evaluating models with precision recall F1 ROC-AUC RMSE MAE and calibration checks,1,Intermediate,Scikit-learn Model Evaluation Docs
+Deep Learning,ML & AI,"deep learning;dl;neural networks;neural network;ann;backpropagation",Neural network architectures backpropagation regularization and training diagnostics,3,Intermediate,DeepLearning.AI / PyTorch Beginner Tutorial
+PyTorch,ML & AI,"pytorch;torch",Tensors autograd Dataset/DataLoader custom nn.Module training and GPU inference in PyTorch,2,Intermediate,PyTorch Official Learn the Basics
+TensorFlow,ML & AI,"tensorflow;tf;keras",Building training and saving neural networks using TensorFlow and Keras Functional API,2,Intermediate,TensorFlow Core Tutorials
+NLP,ML & AI,"nlp;natural language processing;text mining;text analytics",Core NLP tasks tokenization TF-IDF n-grams classification and sequence labeling,2,Intermediate,Hugging Face NLP Course (Intro Chapters)
+Text Preprocessing,ML & AI,"text preprocessing;text cleaning;tokenization;lemmatization;stemming;regex",Cleaning unstructured text normalization regex preservation of technical tokens and stopword tuning,1,Beginner,spaCy & Python re Documentation
+spaCy,ML & AI,"spacy;named entity recognition;ner",Industrial NLP pipelines tokenization POS tagging NER and custom EntityRuler in spaCy,1,Intermediate,spaCy 101 Official Course
+NLTK,ML & AI,"nltk;natural language toolkit",Classic NLP preprocessing corpora stemming lemmatization and baseline text analysis in NLTK,1,Beginner,NLTK Book Chapter 1-3
+Transformers,ML & AI,"transformers;transformer;bert;attention mechanism;self-attention",Attention mechanism encoder/decoder architectures BERT fine-tuning and evaluation,2,Advanced,Hugging Face LLM / NLP Course
+Hugging Face,ML & AI,"hugging face;huggingface;hf hub;transformers library",Using pretrained models tokenizers Datasets and Trainer API from Hugging Face,2,Intermediate,Hugging Face Quickstart Guide
+LLM,ML & AI,"llm;llms;large language model;large language models;generative ai;genai;gpt;gemini",Working with large language models prompting evaluation safety guardrails and latency/cost tradeoffs,2,Intermediate,DeepLearning.AI Short Courses on LLMs
+RAG,ML & AI,"rag;retrieval augmented generation;retrieval-augmented generation",Building Retrieval-Augmented Generation pipelines with chunking retrieval reranking and grounding,2,Intermediate,LangChain / LlamaIndex RAG Tutorials
+Embeddings,ML & AI,"embeddings;text embeddings;sentence transformers;sentence-transformers;semantic search;word2vec",Generating dense vector embeddings and computing cosine similarity for semantic search,1,Intermediate,Sentence Transformers Official Docs
+Prompt Engineering,ML & AI,"prompt engineering;few-shot;chain of thought;structured outputs",Designing reliable prompts system instructions few-shot examples and structured JSON outputs,1,Beginner,OpenAI / Google Prompt Engineering Guides
+LangChain,ML & AI,"langchain;langgraph;llamaindex",Orchestrating prompts retrievers tools and multi-step LLM chains with LangChain,2,Intermediate,LangChain Academy / Docs
+Vector Databases,ML & AI,"vector databases;vector database;vector db;faiss;chromadb;chroma;pinecone;weaviate;qdrant",Indexing querying and filtering dense vectors in FAISS ChromaDB or managed vector stores,1,Intermediate,FAISS & ChromaDB Getting Started Guides
+OpenCV,ML & AI,"opencv;cv2",Image loading transformations filtering contours edge detection and video streams in OpenCV,2,Intermediate,OpenCV Python Tutorials
+CNN,ML & AI,"cnn;cnns;convolutional neural network;convolutional neural networks;resnet",Convolutional layers pooling transfer learning with ResNet/EfficientNet and augmentation,2,Intermediate,PyTorch Computer Vision Tutorial
+YOLO,ML & AI,"yolo;yolov5;yolov8;object detection;bounding boxes",Object detection concepts mAP metrics dataset annotation and training/inference with YOLOv8,2,Intermediate,Ultralytics YOLOv8 Documentation
+Image Processing,ML & AI,"image processing;computer vision;cv;image segmentation;image classification",Color spaces normalization augmentation resizing and preprocessing for vision models,1,Intermediate,Scikit-image & OpenCV Basics
+FastAPI,Frameworks & Backend,"fastapi;fast api;pydantic",Building fast typed REST APIs Pydantic validation async endpoints and OpenAPI docs in FastAPI,1,Beginner,FastAPI Official Tutorial
+Flask,Frameworks & Backend,"flask",Creating lightweight web services templates and REST endpoints with Flask,1,Beginner,Flask Official Quickstart
+Django,Frameworks & Backend,"django;django rest framework;drf",MVC web development ORM migrations authentication and REST APIs with Django,2,Intermediate,Django Official Tutorial
+REST APIs,Frameworks & Backend,"rest api;rest apis;restful api;api;apis;http api;json api;api integration",RESTful design HTTP verbs status codes pagination JSON contracts and API testing,1,Beginner,MDN HTTP & RESTful API Guidelines
+Microservices,Frameworks & Backend,"microservices;microservice;distributed systems",Service boundaries inter-service APIs resilience retries and observability basics,2,Advanced,Twelve-Factor App Methodology
+OOP,Software Engineering,"oop;object oriented programming;object-oriented programming;solid principles",Classes inheritance composition polymorphism encapsulation and clean modular design,1,Beginner,Real Python OOP Guide
+Data Structures,Software Engineering,"data structures;algorithms;dsa;arrays;hash maps;trees;graphs",Arrays hash tables stacks queues trees graphs sorting searching and Big-O analysis,3,Intermediate,NeetCode / MIT OCW Intro to Algorithms
+Testing,Software Engineering,"testing;unit testing;pytest;unittest;tdd;automated testing",Writing deterministic unit and integration tests fixtures mocking and regression checks in pytest,1,Beginner,pytest Official Documentation
+Git,Tools & DevOps,"git;github;gitlab;version control;git workflow",Branching commits pull requests merge conflict resolution and clean README workflows,1,Beginner,Pro Git Book / GitHub Skills
+Docker,Tools & DevOps,"docker;containerization;containers;dockerfile;docker compose",Writing Dockerfiles image layers container networking environment variables and Docker Compose,2,Intermediate,Docker Get Started Guide
+Kubernetes,Tools & DevOps,"kubernetes;k8s;helm",Container orchestration Pods Deployments Services ConfigMaps and scaling basics in Kubernetes,2,Advanced,Kubernetes Official Basics
+CI/CD,Tools & DevOps,"ci/cd;cicd;github actions;jenkins;continuous integration",Automating linting testing and deployments with GitHub Actions pipelines,1,Intermediate,GitHub Actions Quickstart
+MLflow,Tools & DevOps,"mlflow;experiment tracking;model registry",Tracking ML experiments parameters metrics artifacts and model versioning with MLflow,1,Intermediate,MLflow Official Quickstart
+Cloud Deployment,Tools & DevOps,"cloud deployment;cloud;streamlit cloud;render;heroku;deploy;deployment;gcp;azure",Deploying web apps and model APIs to Streamlit Cloud Render or cloud VMs with env config,2,Intermediate,Streamlit Cloud & Render Deployment Guides
+AWS,Tools & DevOps,"aws;amazon web services;s3;ec2;lambda;sagemaker",Core AWS services IAM S3 storage EC2 compute Lambda functions and SageMaker overview,2,Intermediate,AWS Skill Builder Cloud Practitioner
+Linux,Tools & DevOps,"linux;bash;shell scripting;cli;ubuntu",Command line navigation permissions processes SSH networking and basic shell scripting,1,Beginner,Linux Journey Free Guide
+Streamlit,Tools & DevOps,"streamlit;st dashboard",Building interactive data and ML dashboards caching session state and cloud deployment,1,Beginner,Streamlit Official Documentation

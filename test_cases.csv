@@ -1,0 +1,6 @@
+Test Resume,File Name,Expected Top Role,Actual Top Role,Match Score (%),TF-IDF Cosine,Required Skills (%),Result,Comments
+Resume A (PDF),resume_a_data_analyst.pdf,Data Analyst,Data Analyst,89.0,0.2847,100.0,PASS,"PASS - Detected 16 skills; Top-3: Data Analyst (89.0%), Data Scientist (61.3%), Machine Learning Engineer (28.9%)"
+Resume A (DOCX),resume_a_data_analyst.docx,Data Analyst,Data Analyst,89.0,0.2847,100.0,PASS,"PASS - Detected 16 skills; Top-3: Data Analyst (89.0%), Data Scientist (61.3%), Machine Learning Engineer (28.9%)"
+Resume B (DOCX),resume_b_ml_engineer.docx,Machine Learning Engineer,Machine Learning Engineer,95.4,0.3804,100.0,PASS,"PASS - Detected 18 skills; Top-3: Machine Learning Engineer (95.4%), Python Developer (59.3%), Data Scientist (53.9%)"
+Resume C (PDF),resume_c_nlp_engineer.pdf,NLP Engineer,NLP Engineer,95.0,0.4246,100.0,PASS,"PASS - Detected 16 skills; Top-3: NLP Engineer (95.0%), AI Engineer (51.2%), Computer Vision Engineer (33.6%)"
+Resume D (DOCX),resume_d_cv_and_systems.docx,Computer Vision Engineer,Computer Vision Engineer,86.6,0.3334,100.0,PASS,"PASS - Detected 16 skills; Top-3: Computer Vision Engineer (86.6%), Backend Software Engineer (35.6%), NLP Engineer (28.3%)"

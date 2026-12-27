@@ -1,0 +1,18 @@
+# Core dependencies required by the AI Resume Analyzer and Job Recommendation System
+streamlit>=1.36.0
+pypdf>=4.2.0
+python-docx>=1.1.0
+scikit-learn>=1.4.0
+pandas>=2.2.0
+numpy>=1.26.0
+plotly>=5.22.0
+matplotlib>=3.8.0
+fpdf2>=2.7.9
+python-dotenv>=1.0.1
+
+# Testing
+pytest>=8.0.0
+
+# Optional advanced NLP (uncomment if you want to extend with spaCy or Sentence Transformers)
+# spacy>=3.7.0
+# sentence-transformers>=3.0.0

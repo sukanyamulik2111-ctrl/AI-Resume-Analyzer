@@ -1,0 +1,2 @@
+# Keep empty reports directory tracked in Git.
+# Generated user reports are ignored by .gitignore for privacy.

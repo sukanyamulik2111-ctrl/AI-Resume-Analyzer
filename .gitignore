@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+
+# Environment & secrets
+.env
+*.local.env
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Temporary / uploaded user files (privacy protection)
+uploads/
+tmp/
+*.tmp
+
+# Generated personal reports (keep directory tracked via .gitkeep)
+reports/*.pdf
+reports/*.txt
+reports/*.json
+reports/*.csv
+reports/*.md
+!reports/.gitkeep
+
+# Testing & IDE
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Additional environment secrets
+.env.*
+!.env.example
+
+# Python cache and generated files
+*.log
